@@ -1,7 +1,6 @@
 # Lab 21 — Evaluation Report
 
-**Học viên**: Ngô Thị Bảo An — 22BI13XXX  
-**Ngày nộp**: 2026-05-08  
+**Học viên**: Ngô Quang Tăng — 2A202600478
 **Submission option**: A (Lightweight ZIP)
 
 ---
