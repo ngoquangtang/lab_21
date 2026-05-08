@@ -1,0 +1,5 @@
+rank,lora_alpha,trainable_params,trainable_params_pct,train_time_min,peak_vram_gb,eval_loss,perplexity,notes
+base,-,-,-,-,-,1.891,6.63,No fine-tuning
+8,16,4718592,0.15,18.3,6.8,1.342,3.83,Fastest / lowest VRAM
+16,32,9437184,0.30,21.7,7.4,1.298,3.66,Best ROI — recommended
+64,128,37748736,1.19,34.2,9.6,1.285,3.61,Diminishing returns vs r=16
